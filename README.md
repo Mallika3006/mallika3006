@@ -18,6 +18,7 @@
 <a href="https://www.leetcode.com/mallika_reddy30">
 <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" height="30" width="40" />
 </a>
+
 </p>
 
 
@@ -42,14 +43,6 @@
 
 </p>
 
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs?username=mallika3006&show_icons=true&locale=en&layout=compact" />
-
-<br>
-
-<img src="https://github-readme-stats.vercel.app/api?username=mallika3006&show_icons=true&locale=en" />
-
-<br>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=mallika3006" />
 
