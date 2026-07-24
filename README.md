@@ -9,7 +9,6 @@
 <p align="left">
 <a href="https://linkedin.com/in/mallika-r-341101318" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="mallika-r-341101318" height="30" width="40" /></a>
 <a href="https://www.leetcode.com/mallika_reddy30" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="mallika_reddy30" height="30" width="40" /></a>
-<a href="https://www.hackerearth.com/@mallikareddy2006" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerearth.svg" alt="@mallikareddy2006" height="30" width="40" /></a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
@@ -18,3 +17,5 @@
 <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=mallika3006&show_icons=true&locale=en&layout=compact" alt="mallika3006" /></p>
 
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=mallika3006&show_icons=true&locale=en" alt="mallika3006" /></p>
+
+<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=mallika3006&" alt="mallika3006" /></p>
