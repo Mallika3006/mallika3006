@@ -6,44 +6,21 @@
 
 <p>🌱 I’m currently learning <b>Backend Development</b></p>
 
-<p>📫 How to reach me <b>mallikareddy2006@gmail.com</b></p>
-
-<h3>Connect with me:</h3>
-
-<p>
-<a href="https://linkedin.com/in/mallika-r-341101318">
-<img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="30" width="40" />
+<p>📫 Reach out to me at 
+<a href="mailto:mallikareddy2006@gmail.com">
+<b>mallikareddy2006@gmail.com</b>
 </a>
-
-<a href="https://www.leetcode.com/mallika_reddy30">
-<img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" height="30" width="40" />
-</a>
-
 </p>
 
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=mallika3006" />
 
 <h3>Languages and Tools:</h3>
 
-<p>
-<a href="https://www.w3.org/html/">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="40" height="40"/>
-</a>
-
-<a href="https://www.java.com">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="40" height="40"/>
-</a>
-
-<a href="https://www.mysql.com/">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="40" height="40"/>
-</a>
-
-<a href="https://www.python.org">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40" height="40"/>
-</a>
-
-</p>
-
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=mallika3006" />
+![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) 
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white) 
+![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white) 
+![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) 
+![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white) 
+![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white)
 
 </div>
