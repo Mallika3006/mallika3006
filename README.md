@@ -1,3 +1,5 @@
+
+<div align="center">
 <h1 align="center">Hi 👋, I'm Mallika</h1>
 <h3 align="center">Aspiring Software Engineer | Java | Spring Boot</h3>
 
@@ -19,3 +21,4 @@
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=mallika3006&show_icons=true&locale=en" alt="mallika3006" /></p>
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=mallika3006&" alt="mallika3006" /></p>
+</div>
